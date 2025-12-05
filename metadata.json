@@ -1,0 +1,5 @@
+{
+  "name": "DIP ArtLab 2.0",
+  "description": "Advanced Digital Image Processing Laboratory featuring real-time histogram analysis, equalization, and convolution filters.",
+  "requestFramePermissions": []
+}
